@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white min-h-screen flex flex-col">
+
+<nav class="border-b border-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="#" class="flex items-center space-x-2">
+                        <img src="./Logo-RevoU-5.png" alt="Logo Website" class="h-8 w-8 object-contain">
+                        <span class="text-xl font-semibold text-gray-800 hidden sm:block">My Website</span>
+                    </a>
+                </div>
+                <div class="flex border border-gray-700 rounded-md overflow-hidden divide-x divide-gray-700">
+                    
+                    <a href="#" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 transition duration-150">Home</a>
+                    
+                    <a href="#" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 transition duration-150">Our Profile</a>
+                    
+                    <a href="#" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 transition duration-150">Achievement</a>
+                    
+                    <a href="#" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 transition duration-150">Message Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main  class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="pt-10 pb-10 border-b border-black -mx-4 sm:-mx-6 lg:-mx-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="text-4xl font-sans font-bold text-gray-900">
+                    Hi Dwi, Welcome To Website
+            </h1>
+            <p class="mt-2 text-lg text-gray-600">
+                Ini adalah website latihan pertama
+            </p>
+        </div>
+
+        <div class="mt-8 border border-dashed border-gray-50 p-10 h-[300px] flex items-center justify-center text-gray-400">
+            
+            1366×578 
+        </div>      
+            </div>
+        </div>
+        
+        <div class="pt-10 pb-10 border-b border-black -mx-4 sm:-mx-6 lg:-mx-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <section>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-10">
+                        Our Facilitation
+                    </h2>
+                    
+                    <div class="flex justify-start space-x-12 sm:space-x-20 md:space-x-28">
+                        <div class="text-center">
+                            <div class="w-32 h-32 rounded-full border border-black flex items-center justify-center mb-2"></div>
+                            <p class="text-lg font-medium text-gray-700 leading-tight">Professional<br>Teacher</p>
+                        </div>
+                        
+                        <div class="text-center">
+                            <div class="w-32 h-32 rounded-full border border-black flex items-center justify-center mb-2"></div>
+                            <p class="text-lg font-medium text-gray-700">Sport Field</p>
+                        </div>
+
+                        <div class="text-center">
+                            <div class="w-32 h-32 rounded-full border border-black flex items-center justify-center mb-2"></div>
+                            <p class="text-lg font-medium text-gray-700">Classroom</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <div class="pt-10 pb-10 border-b border-black -mx-4 sm:-mx-6 lg:-mx-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <section>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-8">
+                        Message Us
+                    </h2>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10"> 
+                        
+                        <div>
+                            <form id="messageForm" class="space-y-4">
+                                
+                                <div class="flex items-center">
+                                    <label for="nama" class="w-32 text-gray-700">Nama</label>
+                                    <span class="mr-2">:</span>
+                                    <input type="text" id="nama" name="nama" class="flex-1 p-2 border border-gray-700 rounded-md" placeholder="Nama" oninput="updateDisplay()">
+                                </div>
+
+                                <div class="flex items-center">
+                                    <label for="tglLahir" class="w-32 text-gray-700">Tanggal Lahir</label>
+                                    <span class="mr-2">:</span>
+                                    <input type="date" id="tglLahir" name="tglLahir" class="flex-1 p-2 border border-gray-700 rounded-md" value="2023-04-02" onchange="updateDisplay()">
+                                </div>
+
+                                <div class="flex items-center">
+                                    <label class="w-32 text-gray-700">Jenis Kelamin</label>
+                                    <span class="mr-2">:</span>
+                                    <div class="flex space-x-4">
+                                        <label class="flex items-center">
+                                            <input type="radio" name="kelamin" value="Laki-Laki" class="mr-1" checked onchange="updateDisplay()">
+                                            Laki-Laki
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="radio" name="kelamin" value="Perempuan" class="mr-1" onchange="updateDisplay()">
+                                            Perempuan
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="flex">
+                                    <label for="pesan" class="w-32 text-gray-700 pt-2">Pesan</label>
+                                    <span class="mr-2 pt-2">:</span>
+                                    <textarea id="pesan" name="pesan" rows="4" class="flex-1 p-2 border border-gray-500 rounded-md" placeholder="Pesan" oninput="updateDisplay()"></textarea>
+                                </div>
+
+                                <div class="pt-4">
+                                    <button type="submit" class="w-full text-center py-2 border border-gray-300 bg-gray-100 text-gray-800 font-semibold rounded-md shadow-sm hover:bg-gray-200 transition">
+                                        Submit
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="p-4 border border-black h-fit">
+                            <div id="displayArea" class="space-y-2 text-sm text-gray-800">
+                                </div>
+                        </div>
+
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        
+
+    </main>
+    
+    <footer class="border-t border-black py-5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-8 text-right text-xs text-gray-600">
+            Created By RevoU
+        </div>
+    </footer>
+
+    <script>
+        // Fungsi untuk memformat tanggal (misal: 1995-11-01 menjadi 01/11/1995)
+        function formatTanggal(tanggal) {
+            if (!tanggal) return '';
+            const parts = tanggal.split('-'); // format yyyy-mm-dd
+            if (parts.length === 3) {
+                // Mengubah urutan menjadi dd/mm/yyyy
+                return `${parts[2]}/${parts[1]}/${parts[0]}`; 
+            }
+            return tanggal; 
+        }
+
+        // Fungsi untuk mendapatkan string waktu statis
+        function getStaticTimeString() {
+            return 'Fri Jun 17 2022 11:27:28 GMT+0100';
+        }
+
+        // Fungsi utama untuk memperbarui tampilan data
+        function updateDisplay() {
+            const nama = document.getElementById('nama').value || 'Nama';
+            const tglLahirInput = document.getElementById('tglLahir').value;
+            // Tanggal lahir default disesuaikan dengan gambar
+            const tglLahirFormatted = formatTanggal(tglLahirInput) || '02/04/2023'; 
+            const kelamin = document.querySelector('input[name="kelamin"]:checked').value || 'Perempuan';
+            const pesan = document.getElementById('pesan').value || 'Pesan';
+            
+            const timeString = getStaticTimeString();
+            
+            // Format output HTML
+            const output = `
+                <p class="font-bold text-sm">Current time : ${timeString}</p>
+                <hr class="my-2 border-transparent"/>
+                <p class="text-sm"><strong>Nama</strong> : ${nama}</p>
+                <p class="text-sm"><strong>Tanggal Lahir</strong> : ${tglLahirFormatted}</p>
+                <p class="text-sm"><strong>Jenis Kelamin</strong> : ${kelamin}</p>
+                <p class="text-sm whitespace-pre-wrap"><strong>Pesan</strong> : ${pesan}</p>
+            `;
+
+            document.getElementById('displayArea').innerHTML = output;
+        }
+
+        // Jalankan fungsi saat halaman dimuat untuk menampilkan data default
+        document.addEventListener('DOMContentLoaded', () => {
+             // Set nilai default pada form agar sesuai dengan output default gambar
+            document.getElementById('nama').value = 'Dwi Artanti';
+            document.getElementById('tglLahir').value = '2023-04-02'; // Default tanggal disesuaikan
+            document.getElementById('pesan').value = 'Lagi belajar buat Website';
+            document.querySelector('input[name="kelamin"][value="Perempuan"]').checked = true;
+
+            updateDisplay();
+            
+            // Mencegah form submit default
+            const form = document.getElementById('messageForm');
+            if(form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const finalNama = document.getElementById('nama').value;
+                    const finalTglLahir = formatTanggal(document.getElementById('tglLahir').value);
+                    const finalPesan = document.getElementById('pesan').value;
+                    
+                    alert(`Data yang dikirim:\nNama: ${finalNama}\nTanggal Lahir: ${finalTglLahir}\nPesan: ${finalPesan}`);
+                });
+            }
+        });
+
+    </script>
+
+</body>
+</html>
+
