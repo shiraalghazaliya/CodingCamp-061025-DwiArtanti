@@ -16,6 +16,6 @@ function validateForm(){
     if(name===""|| email===""||message===""){
         alert("please fill in all fields.");}
     else{
-        alert("thank you for your message, "+name+ "!");
+        alert("thank you for your message, "+ name+ "!");
     }
 }   
