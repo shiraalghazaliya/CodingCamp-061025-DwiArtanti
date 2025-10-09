@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website portofolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!--Header content-->
+    <header>
+        <nav class="border-b border-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="#" class="flex items-center space-x-2">
+                        <img src="./Logo-RevoU-5.png" alt="Logo Website" class="h-8 w-8 object-contain">
+                        <span class="text-xl font-semibold text-gray-800 hidden sm:block">PipelFlorist</span>
+                    </a>
+                </div>
+
+                <div class="flex border border-gray-700 rounded-md overflow-hidden divide-x divide-gray-700">
+                    
+                    <a href="border rounded" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 transition duration-150">Home</a>
+                    <a href="border rounded" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 transition duration-150">Our Profile</a>
+                    <a href="border rounded" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 transition duration-150">Portofolio</a>
+                    <a href="border rounded" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 transition duration-150">Message Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    </header>
+
+    
+
+    <!-- content section-->
+    <main>
+    <section id="home" class="main-content min-h-[500px] m-[8px]">
+            <h1 class="text-3xl font-bold mb-[16px]">Hi <span id="welcome-speech"></span>, Welcome to Dwi Portfolio
+            </h1>
+            <p class="mb-[16px]">This is a simple portfolio website built using HTML, CSS, and Tailwind CSS.</p>
+        </section>
+
+        <hr />
+
+        <section id="our-profile" class="additional-content min-h-[500px] m-[8px]">
+            <h2 class="text-2xl font-bold mb-[16px]">Our Profile</h2>
+            <p class="mb-[16px]">I am a web developer with a passion for creating beautiful and functional websites.</p>
+
+        </section>
+
+        <hr />
+
+        <section id="portfolio" class="additional-content min-h-[500px] m-[8px]">
+            <h2 class="text-2xl font-bold mb-[16px]">Portfolio</h2>
+            <p class="mb-[16px]">I am a web developer with a passion for creating beautiful and functional websites.</p>
+
+        </section>
+
+        <hr />
+
+        <section id="message-us" class="contact-content min-h-[500px] m-[8px]">
+            <h2 class="text-2xl font-bold mb-[16px]">Message Us</h2>
+
+            <form>
+                <input class="border p-[8px] mb-[16px] w-full" type="text" id="name-input" placeholder="Your Name" />
+                <input class="border p-[8px] mb-[16px] w-full" type="email" id="email-input" placeholder="Your Email" />
+                <textarea class="border p-[8px] mb-[16px] w-full" rows="4" id="message-input"
+                    placeholder="Your Message"></textarea>
+            </form>
+
+            <button onclick="validateForm()" class="bg-red-500 text-white px-[16px] py-[8px] rounded">Message
+                Now</button>
+        </section>
+
+        
+    </main>
+    <!-- content footer-->
+    <footer>
+
+        <div class="footer-content text-right p-[16px] bg-gray-200">
+            &copy; 2025 Dwi Portfolio. All rights reserved.
+        </div>
+    </footer>
+    <!-- javascript external-->
+    <script src="js\script.js"></script>
+</body>
+</html>
