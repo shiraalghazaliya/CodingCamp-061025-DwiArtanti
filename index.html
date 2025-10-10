@@ -3,79 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>website portofolio</title>
+    <title>Portofolio_Dwi</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- CSS External -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <!--Header content-->
-    <header class=" header-content t bg-green-800/50 :pointer-events-none after:absolute after:h-px after:bg-white/10 :  px-4 sm:px-6 lg:px-8P">
-    <div class="relative flex h-20 items-center justify-between">
-        <!-- Logo Icon -->
-        <div class="logo-icon"></div>
+    <header class="bg-green-800/50 px-4 sm:px-6 lg:px-8">
+    <div class="flex h-20 items-center justify-between space-x-4"> 
+        
+        <div class="flex items-center space-x-2">
+            <div class="logo-icon"></div> 
+            <div class="text-xl font-bold text-gray-800">Dwi Artanti</div>
+        </div>
 
-        <nav class="flex border border-bold-300 rounded-md overflow-hidden divide-x divide-green-300:hidden sm:ml-8 sm:block">
-            <a class="rounded-md px-3 py-2 text-sm font-medium bold text-green-380 hover:bg-white/5 hover:text-white" href="#our-profile" href="#home">Home</a>
-            <a class="rounded-md px-3 py-2 text-sm font-medium text-gray-380 hover:bg-white/5 hover:text-white" href="#our-profile">Our Profile</a>
-            <a class="rounded-md px-3 py-2 text-sm font-medium text-gray-380 hover:bg-white/5 hover:text-white" href="#portfolio">Portfolio</a>
-            <a class="rounded-md px-3 py-2 text-sm font-medium text-gray-380 hover:bg-white/5 hover:text-white" href="#message-us">Message Us</a>
+        <nav class="flex border border-bold-300 rounded-md overflow-hidden divide-x divide-green-380">
+            <a class="px-3 py-2 text-sm font-medium text-gray-380 hover:bg-white/5 hover:text-white" href="#home">Home</a>
+            <a class="px-3 py-2 text-sm font-medium text-gray-380 hover:bg-white/5 hover:text-white" href="#profile">Profile</a>
+            <a class="px-3 py-2 text-sm font-medium text-gray-380 hover:bg-white/5 hover:text-white" href="#portofolio">Portofolio</a>
+            <a class="px-3 py-2 text-sm font-medium text-gray-380 hover:bg-white/5 hover:text-white" href="#message-us">Message Us</a>
         </nav>
-    </div>
-    </nav>
-    </header>
-
+        
+        </div>
+</header>
+    
     
 
     <!-- content section-->
     <main>
-    <section id="home" class="main-content min-h-[500px] m-[8px]">
-            <h1 class="text-3xl font-bold mb-[16px]">Hi <span id="welcome-speech"></span>, Welcome to Dwi Portfolio
-            </h1>
-            <p class="mb-[16px]">This is a simple portfolio website built using HTML, CSS, and Tailwind CSS.</p>
+        <br>
+    <section id="home" class="main-content min-h-[500px] m-[8px] sm:px-7 lg:px-8">
+            <h1 class="text-3xl font-bold mb-[16px]">Hi <span id="welcome-speech"></span>, Welcome to My Portofolio
+            </h1> <br>
+            <p class="text-l font-bold leading-relaxed text-gray-900"><i>"It is said that 'Speech is silver, silence is golden. But for brands, action is diamond."</i></p><br>
+            <p class="text-l font-arial leading-relaxed text-gray-900">
+            I am a Content and Copy Writer who believes that words should be followed by action. I turn ideas into compelling narratives and persuasive copy, with a focus on delivering measurable business results—from increasing audience engagement to driving sales conversions. Explore my work and see how my expertise in storytelling and SEO optimization can take your brand to the next level. :)
+            </p>
         </section>
+        <hr>
+        <br>
 
-        <hr />
+        <section id="profile" class="main-content min-h-[500px] m-[8px] sm:px-7 lg:px-8">
+            <h2 class="text-3xl font-bold mb-6"><u>Profile</u></h2>
+            <div class="flex flex-col md:flex-row gap-8 items-center">
+            <div class="foto w-full md:w-1/3"></div>
+            <div class="w-full md:w-2/3">
+            <p class="text-l font-arial leading-relaxed text-gray-900">
+                I'm Dwi Artanti, an copywriter dedicated to effective communication. Armed with a degree in Communication Studies from CIA University, my journey has taken me through the dynamic world of PR and digital marketing. From designing press releases and developing social media strategies for an e-commerce company to directing digital growth. Let's collaborate with you to create inspiring and transformative narratives.
+        </div>
+    </div>
+    </section>
+        <hr>
+        <br>
 
-        <section id="our-profile" class="additional-content min-h-[500px] m-[8px]">
-            <h2 class="text-2xl font-bold mb-[16px]">Our Profile</h2>
-            <p class="mb-[16px]">I am a web developer with a passion for creating beautiful and functional websites.</p>
 
-        </section>
+        <section id="portofolio" class="main-content min-h-[500px] m-[8px] sm:px-7 lg:px-8">
+    <h2 class="text-3xl font-bold mb-6"><u>Portofolio</u></h2>
+    <br>
+    
+    <div class="flex flex-wrap justify-center gap-x-12 gap-y-8">
+        
+        <div class="max-w-[150px] text-center">
+            <div class="contentwriting w-32 h-32 rounded-full border border-black flex items-center justify-center mb-2 overflow-hidden mx-auto"></div>
+            <h5 class="text-lg font-bold text-gray-700">Content Writing</h5>
+            <p class="text-sm text-gray-700">Involves creating content such as blog posts, articles, and website copywriting.</p>
+        </div>
+        
+        <div class="max-w-[150px] text-center">
+            <div class="copywriting w-32 h-32 rounded-full border border-black flex items-center justify-center mb-2 overflow-hidden mx-auto"></div>
+            <h5 class="text-lg font-bold text-gray-700">Copy Writing</h5>
+            <p class="text-sm text-gray-700">Creating compelling copy for ads and other promotional materials to boost products or services.</p>
+        </div>
 
-        <hr />
+        <div class="max-w-[150px] text-center">
+            <div class="sosmedmanag w-32 h-32 rounded-full border border-black flex items-center justify-center mb-2 overflow-hidden mx-auto"></div>
+            <h5 class="text-lg font-bold text-gray-700">Social Media Management</h5>
+            <p class="text-sm text-gray-700">I handle content, scheduling, and management to connect with your followers and expand your reach.</p>
+        </div>
+        
+    </div>
+</section>
+        <hr>
+        <br>
 
-        <section id="portfolio" class="additional-content min-h-[500px] m-[8px]">
-            <h2 class="text-2xl font-bold mb-[16px]">Portfolio</h2>
-            <p class="mb-[16px]">I am a web developer with a passion for creating beautiful and functional websites.</p>
+        <section id="message-us" class="contact-content min-h-[500px] m-[8px] sm:px-7 lg:px-8">
+            <h2 class="text-3xl font-bold mb-[16px]"><u>Message Us</u></h2>
+            <div class="bg-green-700/50 px-4 sm:px-6 lg:px-8">
+                <div class="flex h-20 items-center justify-between space-x-4"> 
+            <div class="text-l font-arial-bold text-gray-1050">Ready to elevate your content and digital strategy?. Let's collaborated and create powerfull content together! </div>
+        </div>
 
-        </section>
-
-        <hr />
-
-        <section id="message-us" class="contact-content min-h-[500px] m-[8px]">
-            <h2 class="text-2xl font-bold mb-[16px]">Message Us</h2>
+            </div>
 
             <form>
-                <input class="border p-[8px] mb-[16px] w-full" type="text" id="name-input" placeholder="Your Name" />
-                <input class="border p-[8px] mb-[16px] w-full" type="email" id="email-input" placeholder="Your Email" />
-                <textarea class="border p-[8px] mb-[16px] w-full" rows="4" id="message-input"
-                    placeholder="Your Message"></textarea>
+                
+                <div class="flex items-center pt-6">
+                    <label for="nama" class="w-32  font-bold text-gray-700">Name</label>
+                        <span class="mr-2">:</span>
+                        <input type="text" id="name-input" name="nama" class="flex-1 p-2 border border-gray-700 rounded-md" placeholder="your name/company">
+                </div>
+
+                <div class="flex items-center pt-4">
+                    <label class="w-32 font-bold text-gray-700">Company Type</label>
+                        <span class="mr-2">:</span>
+                    <div class="flex space-x-4">
+                        <label class="flex items-center">
+                            <input type="radio" name="company" value="UMKM" class="mr-1">
+                            UMKM
+                        </label>
+                        <label class="flex items-center">
+                            <input type="radio" name="company" value="NON-UMKM" class="mr-1">
+                            NON-UMKM
+                        </label>
+                    </div>
+                </div>
+
+                <div class="flex items-center pt-4">
+                    <label for="email" class="w-32 font-bold text-gray-700">Email</label>
+                    <span class="mr-2">:</span>
+                    <input type="text" id="email-input" name="nama" class="flex-1 p-2 border border-gray-700 rounded-md" placeholder="abcd@gmail.com"/>
+                </div>
+
+                <div class="flex pt-4">
+                    <label for="pesan" class="w-32 font-bold text-gray-700 pt-2">Message</label>
+                    <span class="mr-2 pt-2">:</span>
+                    <textarea id="message-input" name="Message" rows="4" class="flex-1 p-2 border border-gray-500 rounded-md" placeholder="Your Message"></textarea>
+                </div>
             </form>
 
-            <div class="pt-4">
-                <button onclick="validateForm()" class= "w-full text-center py-2 border border-green-300 bg-green-200 text-green-80 font-semibold rounded-md shadow-sm hover:bg-green-800/50 transition">Message
+            <div class="flex justify-center pt-4">
+                <button onclick="validateForm()" class= "w-1/3 text-center py-3 px-1  border border-green-300 bg-green-200 text-green-80 font-semibold rounded-md shadow-sm hover:bg-green-800/50 transition">Message
                 Now</button>
             </div>
         </section>
-
-        
     </main>
+
     <!-- content footer-->
     <footer>
 
         <div class="footer-content text-right p-[16px] bg-green-800/50">
-            &copy; 2025 Dwi Portfolio. All rights reserved.
+            &copy; 2025 Portfolio Dwi. All rights reserved.
         </div>
     </footer>
     <!-- javascript external-->

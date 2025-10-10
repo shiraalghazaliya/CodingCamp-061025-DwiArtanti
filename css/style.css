@@ -7,6 +7,54 @@
     background-size: cover;
 }
 
+.foto{
+    background-color: grey;
+    height: 350px;
+    max-width: 250px;
+    margin: px auto; /* Memberikan margin di atas/bawah 8px dan menengahkan horizontal */
+    border-radius: 10%;
+     background-size: contain;   /* Gambar akan discale down agar sepenuhnya terlihat dalam elemen */
+    background-repeat: repeat; /* Mencegah gambar berulang */
+    background-position: center;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3wEbguhOA1bxt-fsx-N_OpNWXX0FYp7oRJQ&s);}
+
+.contentwriting{
+    background-color: grey;
+    height: 150px;
+    max-width: 150px;
+    margin: auto; /* Memberikan margin di atas/bawah 8px dan menengahkan horizontal */
+    background-size: contain;   /* Gambar akan discale down agar sepenuhnya terlihat dalam elemen */
+    background-repeat: repeat; /* Mencegah gambar berulang */
+    background-position: center; /* Menengahkan gambar secara horizontal dan vertikal */
+    border-radius: 10%;
+    background-image: url(https://res.cloudinary.com/arkademi-tech/images/f_auto,q_auto/v1665653713/cara-menjadi-content-writer/cara-menjadi-content-writer.webp?_i=AA);
+}
+
+.copywriting{
+    background-color: grey;
+    height: 150px;
+    max-width: 150px;
+    margin: auto; /* Memberikan margin di atas/bawah 8px dan menengahkan horizontal */
+    border-radius: 10%;
+    background-size: contain;   /* Gambar akan discale down agar sepenuhnya terlihat dalam elemen */
+    background-repeat: repeat; /* Mencegah gambar berulang */
+    background-position: center; /* Menengahkan gambar secara horizontal dan vertikal */
+    background-image: url(https://bowwe.com/upload/domain/37991/images/032_HowToBecomeCopy/Article_Cover_How_to_become_a_copywriter.webp);
+}
+
+.sosmedmanag{
+    background-color: grey;
+    height: 150px;
+    max-width: 150px;
+    margin: auto; /* Memberikan margin di atas/bawah 8px dan menengahkan horizontal */
+    background-size: contain;   /* Gambar akan discale down agar sepenuhnya terlihat dalam elemen */
+    background-repeat: repeat; /* Mencegah gambar berulang */
+    background-position: center; /* Menengahkan gambar secara horizontal dan vertikal */
+    border-radius: 10%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPNYcbxedAUtR9JNwM0OzMel5qHa-E7pE6fQ&s);
+}
+
+
 .main-header {
     display: flex;
     justify-content: space-between;
